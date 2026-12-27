@@ -1,7 +1,7 @@
 """Two Drops Left: write the passive-aggressive note to /output/entry.txt."""
 
 NOTE = (
-    "Dear colleague, thank you for leaving two drops, just enough to prove "
+    "Dear colleague, thank you for leaving two drops: just enough to prove "
     "coffee once lived here. Please brew a fresh pot instead of curating "
     "the exhibit."
 )
