@@ -41,3 +41,13 @@ laugh, 3 razor-sharp office satire / polite sting, 4 clear & tight,
 Best balance: instant laugh (coffee "once lived here"), polite surface,
 specific fresh detail (curating the exhibit), tight single line a tired
 colleague would tape above the pot.
+
+## Reviser round (2026-12-27, finisher)
+Re-read winner against rubric: weakest point was rhythm, the comma after
+"two drops" blurred the pause before the punchline. Tested colon variant
+(same 150/180 chars): "two drops: just enough to prove..." — colon makes
+the two drops the exhibit label, sharper satire, same polite surface.
+Also "Kindly brew" variant scored lower (stock office phrase), and moving
+"Dear colleague" mid-line broke the note format. Colon variant kept.
+Self-score: on-topic 5, instant laugh 5, satire 5, tight 5, fresh 5 = 25/25
+on paper; field risk remains the museum image being used by others.
