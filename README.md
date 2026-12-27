@@ -6,3 +6,5 @@
 
 `main.py` writes one polite, passive-aggressive coffee-machine note to
 `/output/entry.txt`. Candidate tournament in `NOTES.md`.
+
+Bounty: https://make.fun/bounty/u-bryanphan-two-drops-left-the-passive-aggressive-69c8dd98
